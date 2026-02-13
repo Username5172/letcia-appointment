@@ -44,7 +44,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const emailFromPhone = (telefone: string) => {
     const digits = normalizePhone(telefone);
     // Domain is arbitrary; it only needs to be consistent.
-    return `${digits}@leticia.local`;
+    return `${digits}@leticia.app`;
   };
 
   const ADMIN_PHONE = "1998908-3955";
